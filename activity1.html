@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Box Content</title>
+        <style>
+            body{
+                background-color: bisque;
+            }
+            p{
+                background-color: cornflowerblue;
+                margin: 100px;
+                padding: 100px;
+                border: 5px dashed;
+                border-color: aliceblue;
+                text-align: center;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-size: 30px;
+            }
+            .Parent{
+                display: flex;
+                justify-content: space-evenly;
+                flex-wrap: wrap;
+                flex-direction: row-reverse;
+                gap: 100px;
+            }
+
+            .box1{
+                height: 200px;
+                width:300px ;
+                background-color: red;
+                border: 5px solid green;
+                text-align: center;
+            }
+            .box2{
+                height: 200px;
+                width:300px ;
+                background-color: red;
+                border: 5px solid white;
+                text-align: center;
+            }
+            .box3{
+                height: 200px;
+                width:300px ;
+                background-color: rgb(2, 154, 157);
+                border: 5px solid rgb(0, 255, 60);
+                text-align: center;
+            }
+            .box4{
+                height: 200px;
+                width:300px ;
+                background-color: rgb(100, 5, 183);
+                border: 5px solid rgb(0, 255, 106);
+                text-align: center;
+            }
+            .box5{
+                height: 200px;
+                width:300px ;
+                background-color: green;
+                border: 5px solid red;
+                text-align: center;
+            }
+
+
+
+        </style>
+    </head>
+
+    <body>
+        <p>Hello! World</p>
+        
+        <div class="Parent">
+            <div class="box1">
+                Welcome to Codingal
+            </div>
+
+            <div class="box2">
+                Welcome to Codingal
+            </div>
+
+            <div class="box3">
+                Welcome to Codingal
+            </div>
+
+            <div class="box4" >
+                Welcome to Codingal
+            </div>
+
+            <div class="box5" >
+                Welcome to Codingal
+            </div>
+        </div>
+    </body>
+</html>
